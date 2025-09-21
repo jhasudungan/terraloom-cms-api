@@ -13,6 +13,7 @@ public class CreateUpdateProductRequest {
     private BigInteger stock;
     private BigInteger price;
     private String imageUrl;
+    private String imageUrlSecure;
     private Boolean isActive;
 
 }

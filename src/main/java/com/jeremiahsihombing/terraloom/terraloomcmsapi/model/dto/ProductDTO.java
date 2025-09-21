@@ -20,6 +20,7 @@ public class ProductDTO extends BaseDTO {
     private BigInteger stock;
     private BigInteger price;
     private String imageUrl;
+    private String imageUrlSecure;
     private CategoryDTO category;
 
     public ProductDTO (Product product) {
@@ -34,6 +35,7 @@ public class ProductDTO extends BaseDTO {
         this.stock = product.getStock();
         this.price = product.getPrice();
         this.imageUrl = product.getImageUrl();
+        this.imageUrlSecure = product.getImageUrlSecure();
 
         CategoryDTO category = new CategoryDTO();
         category.setId(product.getCategory().getId());

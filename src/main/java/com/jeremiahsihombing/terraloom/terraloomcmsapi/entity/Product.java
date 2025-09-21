@@ -47,6 +47,9 @@ public class Product extends BaseEntity {
     @Column(name = "image_url", nullable = false, columnDefinition = "text")
     private String imageUrl;
 
+    @Column(name = "image_url_secure", columnDefinition = "text")
+    private String imageUrlSecure;
+
     // Relationship: Product had many order item
     @OneToMany(mappedBy = "product", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
     List<OrderItem> orderItems;
