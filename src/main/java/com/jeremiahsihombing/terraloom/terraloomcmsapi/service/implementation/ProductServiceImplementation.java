@@ -133,6 +133,7 @@ public class ProductServiceImplementation implements ProductService {
         newProduct.setPrice(request.getPrice());
         newProduct.setStock(request.getStock());
         newProduct.setImageUrl(request.getImageUrl());
+        newProduct.setImageUrlSecure(request.getImageUrlSecure());
 
         String currentUser = authenticationService.getLoggedInUsername();
         newProduct.setIsActive(true);
@@ -169,6 +170,7 @@ public class ProductServiceImplementation implements ProductService {
         productInDB.setPrice(request.getPrice());
         productInDB.setStock(request.getStock());
         productInDB.setImageUrl(request.getImageUrl());
+        productInDB.setImageUrlSecure(request.getImageUrlSecure());
         productInDB.setIsActive(request.getIsActive());
 
         String currentUser = authenticationService.getLoggedInUsername();
