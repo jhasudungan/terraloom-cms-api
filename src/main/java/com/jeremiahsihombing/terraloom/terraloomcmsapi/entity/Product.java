@@ -44,7 +44,7 @@ public class Product extends BaseEntity {
     @Column(name = "price", nullable = false)
     private BigInteger price;
 
-    @Column(name = "image_url", nullable = false, columnDefinition = "text")
+    @Column(name = "image_url", columnDefinition = "text")
     private String imageUrl;
 
     @Column(name = "image_url_secure", columnDefinition = "text")

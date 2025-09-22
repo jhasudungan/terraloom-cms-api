@@ -89,7 +89,8 @@ CREATE TABLE public.order_items (
 	updated_by varchar(100) NULL,
 	deleted_at timestamp NULL,
 	product_name_snapshot varchar(200) NULL,
-	product_image_url_snapshot varchar(200) NULL,
+	product_image_url_snapshot text NULL,
+	product_image_url_secure_snapshot text NULL,
 	CONSTRAINT order_items_pkey PRIMARY KEY (order_item_reference)
 );
 
@@ -116,7 +117,8 @@ CREATE TABLE public.products (
 	description text NOT NULL,
 	stock int8 NOT NULL,
 	price int8 NOT NULL,
-	image_url text NOT NULL,
+	image_url text NULL,
+	image_url_secure text NULL,
 	is_active bool NOT NULL,
 	created_at timestamp DEFAULT CURRENT_TIMESTAMP NULL,
 	updated_at timestamp DEFAULT CURRENT_TIMESTAMP NULL,

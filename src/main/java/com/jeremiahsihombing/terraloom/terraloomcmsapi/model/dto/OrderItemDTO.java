@@ -29,6 +29,7 @@ public class OrderItemDTO {
         productDTO.setId(orderItem.getProduct().getId());
         productDTO.setName(orderItem.getProductNameSnapshot());
         productDTO.setImageUrl(orderItem.getProductImageUrlSnapshot());
+        productDTO.setImageUrlSecure(orderItem.getProductImageUrlSecureSnapshot());
 
         this.setProduct(productDTO);
 

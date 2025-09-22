@@ -30,6 +30,9 @@ public class OrderItem {
     @Column(name = "product_image_url_snapshot")
     private String productImageUrlSnapshot;
 
+    @Column(name = "product_image_url_secure_snapshot")
+    private String productImageUrlSecureSnapshot;
+
     @Column(name = "quantity")
     private BigInteger quantity;
 
